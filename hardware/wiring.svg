@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="720" viewBox="0 0 1040 720" role="img" aria-labelledby="title">
+<title id="title">Pomoduino wiring overview</title>
+<style>
+        text{font:16px sans-serif;fill:#182b3a}.heading{font-size:28px;font-weight:bold}
+        .label{font-weight:bold}.small{font-size:14px}.net{font:14px monospace;fill:#075e56}
+        .box{fill:#edf4f7;stroke:#31495a;stroke-width:2}.wire{fill:none;stroke:#085f54;stroke-width:2}
+        .unknown{fill:none;stroke:#925013;stroke-width:2;stroke-dasharray:6 5}
+        .note{fill:#fff4e5;stroke:#d7ab77}
+        </style><rect width="1040" height="720" fill="white"/>
+<text x="30" y="43" class="heading">Pomoduino wiring overview</text>
+<text x="30" y="69" class="small">Solid lines and matching rail labels show connections. The battery feed is optional.</text>
+<rect x="33" y="351" width="973" height="212" rx="5" class="box"/>
+<text x="48" y="550" class="small">Solderless breadboard</text>
+<rect x="128" y="124" width="667" height="77" rx="5" class="box"/>
+<text x="148" y="154" class="label">A1  ELEGOO Uno R3</text>
+<rect x="832" y="125" width="173" height="75" rx="5" class="note"/>
+<text x="848" y="151" class="label">BT1  Battery</text>
+<text x="848" y="178" class="small">9 V via barrel jack</text>
+<path d="M 795 160 H 832" class="unknown"/>
+<rect x="55" y="433" width="132" height="80" rx="5" class="box"/>
+<text x="66" y="461" class="label">SW1  Button</text>
+<text x="66" y="492" class="net">GND</text>
+<rect x="207" y="433" width="134" height="80" rx="5" class="box"/>
+<text x="219" y="461" class="label">BZ1  Piezo</text>
+<text x="219" y="492" class="net">GND</text>
+<rect x="361" y="433" width="141" height="80" rx="5" class="box"/>
+<text x="373" y="461" class="label">RV1  10 kΩ</text>
+<text x="373" y="492" class="net">+5V / GND</text>
+<rect x="525" y="433" width="459" height="105" rx="5" class="box"/>
+<text x="542" y="482" class="label">DS1  16×2 HD44780-compatible LCD</text>
+<text x="542" y="512" class="small">VDD +5V   ·   VSS / R/W GND   ·   DB0–DB3 unused</text>
+<path d="M 465 201 V 275 L 545 320 V 433" class="wire"/>
+<text x="455" y="190" class="small">D7</text>
+<text x="548" y="453" class="small">RS</text>
+<path d="M 525 201 V 275 L 605 320 V 433" class="wire"/>
+<text x="515" y="190" class="small">D8</text>
+<text x="608" y="453" class="small">E</text>
+<path d="M 585 201 V 275 L 665 320 V 433" class="wire"/>
+<text x="575" y="190" class="small">D9</text>
+<text x="668" y="453" class="small">DB4</text>
+<path d="M 645 201 V 275 L 725 320 V 433" class="wire"/>
+<text x="635" y="190" class="small">D10</text>
+<text x="728" y="453" class="small">DB5</text>
+<path d="M 705 201 V 275 L 785 320 V 433" class="wire"/>
+<text x="695" y="190" class="small">D11</text>
+<text x="788" y="453" class="small">DB6</text>
+<path d="M 765 201 V 275 L 845 320 V 433" class="wire"/>
+<text x="755" y="190" class="small">D12</text>
+<text x="848" y="453" class="small">DB7</text>
+<path d="M 149 201 V 254 H 114 V 433" class="wire"/>
+<text x="137" y="190" class="small">D2</text>
+<path d="M 299 201 V 254 H 264 V 433" class="wire"/>
+<text x="287" y="190" class="small">D3</text>
+<text x="351" y="190" class="net">+5V / GND</text>
+<path d="M 502 484 H 525" class="wire"/>
+<text x="506" y="473" class="small">VO</text>
+<path d="M 907 433 V 416 M 958 433 V 416" class="wire"/>
+<text x="851" y="410" class="net">A +5V · K GND</text>
+<rect x="30" y="575" width="980" height="116" rx="5" class="note"/>
+<text x="47" y="601" class="small">LCD backlight: use a 5 V module with built-in current limiting for this hookup.</text>
+<text x="47" y="624" class="small">BZ1: use a 5 V active buzzer rated for direct drive from D3.</text>
+<text x="47" y="647" class="small">BT1: optional 9 V supply via the barrel jack. Verify the lead polarity before connecting.</text>
+<text x="47" y="670" class="small">LCD pin IDs are logical labels; confirm physical pin order on your module.</text>
+</svg>

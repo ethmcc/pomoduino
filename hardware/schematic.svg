@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="720" viewBox="0 0 1040 720" role="img" aria-labelledby="title">
+<title id="title">Pomoduino electrical schematic</title>
+<style>
+        text{font:16px sans-serif;fill:#182b3a}.heading{font-size:28px;font-weight:bold}
+        .label{font-weight:bold}.small{font-size:14px}.net{font:14px monospace;fill:#075e56}
+        .box{fill:#edf4f7;stroke:#31495a;stroke-width:2}.wire{fill:none;stroke:#085f54;stroke-width:2}
+        .unknown{fill:none;stroke:#925013;stroke-width:2;stroke-dasharray:6 5}
+        .note{fill:#fff4e5;stroke:#d7ab77}
+        </style><rect width="1040" height="720" fill="white"/>
+<text x="30" y="43" class="heading">Pomoduino electrical schematic</text>
+<text x="30" y="69" class="small">Matching net names indicate a connection.</text>
+<rect x="169.112" y="144.3625" width="170.68800000000002" height="180" rx="5" class="box"/>
+<text x="169.112" y="136.3625" class="label">A1  Uno</text>
+<text x="177.112" y="166.3625" class="small">D7</text>
+<path d="M 129.112 161.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="165.3625" class="net">LCD_RS</text>
+<text x="177.112" y="183.3625" class="small">D8</text>
+<path d="M 129.112 178.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="182.3625" class="net">LCD_E</text>
+<text x="177.112" y="200.3625" class="small">D9</text>
+<path d="M 129.112 195.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="199.3625" class="net">LCD_DB4</text>
+<text x="177.112" y="217.3625" class="small">D10</text>
+<path d="M 129.112 212.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="216.3625" class="net">LCD_DB5</text>
+<text x="177.112" y="234.3625" class="small">D11</text>
+<path d="M 129.112 229.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="233.3625" class="net">LCD_DB6</text>
+<text x="177.112" y="251.3625" class="small">D12</text>
+<path d="M 129.112 246.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="250.3625" class="net">LCD_DB7</text>
+<text x="177.112" y="268.3625" class="small">D2</text>
+<path d="M 129.112 263.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="267.3625" class="net">BTN_D2</text>
+<text x="177.112" y="285.3625" class="small">D3</text>
+<path d="M 129.112 280.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="284.3625" class="net">BUZZ_D3</text>
+<text x="177.112" y="302.3625" class="small">5V</text>
+<path d="M 129.112 297.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="301.3625" class="net">+5V</text>
+<text x="177.112" y="319.3625" class="small">GND</text>
+<path d="M 129.112 314.3625 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="318.3625" class="net">GND</text>
+<rect x="650.696" y="144.3625" width="310.89599999999996" height="282" rx="5" class="box"/>
+<text x="650.696" y="136.3625" class="label">DS1  16×2 HD44780-compatible LCD</text>
+<text x="658.696" y="166.3625" class="small">RS</text>
+<path d="M 610.696 161.3625 H 650.696" class="wire"/>
+<text x="525.696" y="165.3625" class="net">LCD_RS</text>
+<text x="658.696" y="183.3625" class="small">E</text>
+<path d="M 610.696 178.3625 H 650.696" class="wire"/>
+<text x="525.696" y="182.3625" class="net">LCD_E</text>
+<text x="658.696" y="200.3625" class="small">DB4</text>
+<path d="M 610.696 195.3625 H 650.696" class="wire"/>
+<text x="525.696" y="199.3625" class="net">LCD_DB4</text>
+<text x="658.696" y="217.3625" class="small">DB5</text>
+<path d="M 610.696 212.3625 H 650.696" class="wire"/>
+<text x="525.696" y="216.3625" class="net">LCD_DB5</text>
+<text x="658.696" y="234.3625" class="small">DB6</text>
+<path d="M 610.696 229.3625 H 650.696" class="wire"/>
+<text x="525.696" y="233.3625" class="net">LCD_DB6</text>
+<text x="658.696" y="251.3625" class="small">DB7</text>
+<path d="M 610.696 246.3625 H 650.696" class="wire"/>
+<text x="525.696" y="250.3625" class="net">LCD_DB7</text>
+<text x="658.696" y="268.3625" class="small">DB0</text>
+<text x="632.696" y="268.3625" class="">×</text>
+<text x="658.696" y="285.3625" class="small">DB1</text>
+<text x="632.696" y="285.3625" class="">×</text>
+<text x="658.696" y="302.3625" class="small">DB2</text>
+<text x="632.696" y="302.3625" class="">×</text>
+<text x="658.696" y="319.3625" class="small">DB3</text>
+<text x="632.696" y="319.3625" class="">×</text>
+<text x="658.696" y="336.3625" class="small">VDD</text>
+<path d="M 610.696 331.3625 H 650.696" class="wire"/>
+<text x="525.696" y="335.3625" class="net">+5V</text>
+<text x="658.696" y="353.3625" class="small">VSS</text>
+<path d="M 610.696 348.3625 H 650.696" class="wire"/>
+<text x="525.696" y="352.3625" class="net">GND</text>
+<text x="658.696" y="370.3625" class="small">R/W</text>
+<path d="M 610.696 365.3625 H 650.696" class="wire"/>
+<text x="525.696" y="369.3625" class="net">GND</text>
+<text x="658.696" y="387.3625" class="small">VO</text>
+<path d="M 610.696 382.3625 H 650.696" class="wire"/>
+<text x="525.696" y="386.3625" class="net">LCD_VO</text>
+<text x="658.696" y="404.3625" class="small">A</text>
+<path d="M 610.696 399.3625 H 650.696" class="wire"/>
+<text x="525.696" y="403.3625" class="net">+5V</text>
+<text x="658.696" y="421.3625" class="small">K</text>
+<path d="M 610.696 416.3625 H 650.696" class="wire"/>
+<text x="525.696" y="420.3625" class="net">GND</text>
+<rect x="169.112" y="378.36" width="225.552" height="44" rx="5" class="box"/>
+<text x="169.112" y="370.36" class="label">SW1  Momentary switch</text>
+<text x="177.112" y="400.36" class="small">Contact</text>
+<path d="M 129.112 395.36 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="399.36" class="net">BTN_D2</text>
+<text x="177.112" y="417.36" class="small">Contact</text>
+<path d="M 129.112 412.36 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="416.36" class="net">GND</text>
+<rect x="169.112" y="471.959" width="225.552" height="44" rx="5" class="box"/>
+<text x="169.112" y="463.959" class="label">BZ1  Active piezo</text>
+<text x="177.112" y="493.959" class="small">Drive</text>
+<path d="M 129.112 488.959 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="492.959" class="net">BUZZ_D3</text>
+<text x="177.112" y="510.959" class="small">Return</text>
+<path d="M 129.112 505.959 H 169.112" class="wire"/>
+<text x="44.111999999999995" y="509.959" class="net">GND</text>
+<rect x="650.696" y="454.941" width="310.89599999999996" height="61" rx="5" class="box"/>
+<text x="650.696" y="446.941" class="label">RV1  10 kΩ contrast pot</text>
+<text x="658.696" y="476.941" class="small">End</text>
+<path d="M 610.696 471.941 H 650.696" class="wire"/>
+<text x="525.696" y="475.941" class="net">+5V</text>
+<text x="658.696" y="493.941" class="small">Wiper</text>
+<path d="M 610.696 488.941 H 650.696" class="wire"/>
+<text x="525.696" y="492.941" class="net">LCD_VO</text>
+<text x="658.696" y="510.941" class="small">End</text>
+<path d="M 610.696 505.941 H 650.696" class="wire"/>
+<text x="525.696" y="509.941" class="net">GND</text>
+<rect x="30" y="575" width="980" height="116" rx="5" class="note"/>
+<text x="47" y="601" class="small">LCD backlight: use a 5 V module with built-in current limiting for this hookup.</text>
+<text x="47" y="624" class="small">BZ1: use a 5 V active buzzer rated for direct drive from D3.</text>
+<text x="47" y="647" class="small">BT1: optional 9 V supply via the barrel jack. Verify the lead polarity before connecting.</text>
+<text x="47" y="670" class="small">LCD pin IDs are logical labels; confirm physical pin order on your module.</text>
+</svg>

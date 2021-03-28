@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="714" viewBox="0 0 660 714" role="img" aria-labelledby="title desc">
+<title id="title">LCD1602 pin-by-pin wiring</title>
+<desc id="desc">Six signal leads go to Uno D7 through D12, power and backlight use 5 volts and ground, and the contrast potentiometer wiper connects to VO. The four low data pins remain open.</desc>
+<rect width="660" height="734" fill="#fff"/>
+<style>
+text{font:17px system-ui,sans-serif;fill:#1c3441}
+.heading{font-size:27px;font-weight:700}.label{font-weight:700}
+.small{font-size:15px}.pin{font:17px monospace}
+</style>
+<text x="28" y="43" class="heading">LCD1602 pin-by-pin wiring</text>
+<text x="28" y="69" class="small">Follow the pin labels on your module. Header orientation can vary.</text>
+<rect x="28" y="92" width="604" height="545" rx="12" fill="#f0f6f6"/>
+<text x="50" y="124" class="label">LCD header</text>
+<text x="400" y="124" class="label">Connect to</text>
+
+<rect x="44" y="134" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="151" text-anchor="middle" class="small">1</text>
+<text x="88" y="151" class="pin">VSS</text>
+<path d="M 173 147 H 374" stroke="#526575" stroke-width="3"/>
+<circle cx="173" cy="147" r="4" fill="#526575"/>
+<circle cx="374" cy="147" r="4" fill="#526575"/>
+<text x="400" y="151" class="label">GND</text>
+<rect x="44" y="165" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="182" text-anchor="middle" class="small">2</text>
+<text x="88" y="182" class="pin">VDD</text>
+<path d="M 173 178 H 374" stroke="#ac3328" stroke-width="3"/>
+<circle cx="173" cy="178" r="4" fill="#ac3328"/>
+<circle cx="374" cy="178" r="4" fill="#ac3328"/>
+<text x="400" y="182" class="label">5V</text>
+<rect x="44" y="196" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="213" text-anchor="middle" class="small">3</text>
+<text x="88" y="213" class="pin">VO</text>
+<path d="M 173 209 H 374" stroke="#6d45a0" stroke-width="3"/>
+<circle cx="173" cy="209" r="4" fill="#6d45a0"/>
+<circle cx="374" cy="209" r="4" fill="#6d45a0"/>
+<text x="400" y="213" class="label">10 kΩ wiper</text>
+<rect x="44" y="227" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="244" text-anchor="middle" class="small">4</text>
+<text x="88" y="244" class="pin">RS</text>
+<path d="M 173 240 H 374" stroke="#066d62" stroke-width="3"/>
+<circle cx="173" cy="240" r="4" fill="#066d62"/>
+<circle cx="374" cy="240" r="4" fill="#066d62"/>
+<text x="400" y="244" class="label">D7</text>
+<rect x="44" y="258" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="275" text-anchor="middle" class="small">5</text>
+<text x="88" y="275" class="pin">R/W</text>
+<path d="M 173 271 H 374" stroke="#526575" stroke-width="3"/>
+<circle cx="173" cy="271" r="4" fill="#526575"/>
+<circle cx="374" cy="271" r="4" fill="#526575"/>
+<text x="400" y="275" class="label">GND</text>
+<rect x="44" y="289" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="306" text-anchor="middle" class="small">6</text>
+<text x="88" y="306" class="pin">E</text>
+<path d="M 173 302 H 374" stroke="#066d62" stroke-width="3"/>
+<circle cx="173" cy="302" r="4" fill="#066d62"/>
+<circle cx="374" cy="302" r="4" fill="#066d62"/>
+<text x="400" y="306" class="label">D8</text>
+<rect x="44" y="320" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="337" text-anchor="middle" class="small">7</text>
+<text x="88" y="337" class="pin">DB0</text>
+<text x="400" y="337" class="label">Leave open</text>
+<rect x="44" y="351" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="368" text-anchor="middle" class="small">8</text>
+<text x="88" y="368" class="pin">DB1</text>
+<text x="400" y="368" class="label">Leave open</text>
+<rect x="44" y="382" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="399" text-anchor="middle" class="small">9</text>
+<text x="88" y="399" class="pin">DB2</text>
+<text x="400" y="399" class="label">Leave open</text>
+<rect x="44" y="413" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="430" text-anchor="middle" class="small">10</text>
+<text x="88" y="430" class="pin">DB3</text>
+<text x="400" y="430" class="label">Leave open</text>
+<rect x="44" y="444" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="461" text-anchor="middle" class="small">11</text>
+<text x="88" y="461" class="pin">DB4</text>
+<path d="M 173 457 H 374" stroke="#066d62" stroke-width="3"/>
+<circle cx="173" cy="457" r="4" fill="#066d62"/>
+<circle cx="374" cy="457" r="4" fill="#066d62"/>
+<text x="400" y="461" class="label">D9</text>
+<rect x="44" y="475" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="492" text-anchor="middle" class="small">12</text>
+<text x="88" y="492" class="pin">DB5</text>
+<path d="M 173 488 H 374" stroke="#066d62" stroke-width="3"/>
+<circle cx="173" cy="488" r="4" fill="#066d62"/>
+<circle cx="374" cy="488" r="4" fill="#066d62"/>
+<text x="400" y="492" class="label">D10</text>
+<rect x="44" y="506" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="523" text-anchor="middle" class="small">13</text>
+<text x="88" y="523" class="pin">DB6</text>
+<path d="M 173 519 H 374" stroke="#066d62" stroke-width="3"/>
+<circle cx="173" cy="519" r="4" fill="#066d62"/>
+<circle cx="374" cy="519" r="4" fill="#066d62"/>
+<text x="400" y="523" class="label">D11</text>
+<rect x="44" y="537" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="554" text-anchor="middle" class="small">14</text>
+<text x="88" y="554" class="pin">DB7</text>
+<path d="M 173 550 H 374" stroke="#066d62" stroke-width="3"/>
+<circle cx="173" cy="550" r="4" fill="#066d62"/>
+<circle cx="374" cy="550" r="4" fill="#066d62"/>
+<text x="400" y="554" class="label">D12</text>
+<rect x="44" y="568" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="585" text-anchor="middle" class="small">15</text>
+<text x="88" y="585" class="pin">A</text>
+<path d="M 173 581 H 374" stroke="#ac3328" stroke-width="3"/>
+<circle cx="173" cy="581" r="4" fill="#ac3328"/>
+<circle cx="374" cy="581" r="4" fill="#ac3328"/>
+<text x="400" y="585" class="label">5V</text>
+<rect x="44" y="599" width="28" height="23" rx="5" fill="#dce9eb"/>
+<text x="58" y="616" text-anchor="middle" class="small">16</text>
+<text x="88" y="616" class="pin">K</text>
+<path d="M 173 612 H 374" stroke="#526575" stroke-width="3"/>
+<circle cx="173" cy="612" r="4" fill="#526575"/>
+<circle cx="374" cy="612" r="4" fill="#526575"/>
+<text x="400" y="616" class="label">GND</text>
+<text x="28" y="667" class="small">Connect the potentiometer outer terminals to Uno 5V and GND.</text>
+<text x="28" y="690" class="small">Use a 5 V backlight module with built-in current limiting for this hookup.</text>
+</svg>

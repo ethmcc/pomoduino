@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Pomoduino") (type "KiCad") (uri "${KIPRJMOD}/Pomoduino.kicad_sym") (options "") (descr "Pomoduino breadboard parts"))
+)
