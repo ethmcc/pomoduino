@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    {"type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {}},
+    {"type": "wokwi-lcd1602", "id": "lcd", "top": -135, "left": 295, "attrs": {"pins": "full", "background": "blue", "color": "white"}},
+    {"type": "wokwi-potentiometer", "id": "contrast", "top": -105, "left": 180, "attrs": {}},
+    {"type": "wokwi-pushbutton", "id": "button", "top": 145, "left": 330, "attrs": {"color": "blue", "label": "Start / restart"}},
+    {"type": "wokwi-logic-analyzer", "id": "logic", "top": 25, "left": 420, "attrs": {"channelNames": "Buzzer_D3,Button_D2,D2,D3,D4,D5,D6,D7", "filename": "pomoduino"}}
+  ],
+  "connections": [
+    ["uno:5V", "lcd:VDD", "red", []],
+    ["uno:5V", "lcd:A", "red", []],
+    ["uno:GND.1", "lcd:VSS", "black", []],
+    ["uno:GND.1", "lcd:RW", "black", []],
+    ["uno:GND.1", "lcd:K", "black", []],
+    ["uno:5V", "contrast:VCC", "red", []],
+    ["uno:GND.1", "contrast:GND", "black", []],
+    ["contrast:SIG", "lcd:V0", "purple", []],
+    ["uno:7", "lcd:RS", "green", []],
+    ["uno:8", "lcd:E", "orange", []],
+    ["uno:9", "lcd:D4", "blue", []],
+    ["uno:10", "lcd:D5", "violet", []],
+    ["uno:11", "lcd:D6", "brown", []],
+    ["uno:12", "lcd:D7", "cyan", []],
+    ["uno:2", "button:1.l", "green", []],
+    ["uno:GND.1", "button:2.l", "black", []],
+    ["uno:3", "logic:D0", "purple", []],
+    ["uno:2", "logic:D1", "green", []],
+    ["uno:GND.1", "logic:GND", "black", []]
+  ]
+}
